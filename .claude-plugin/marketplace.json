@@ -1,0 +1,12 @@
+{
+  "name": "beatechs",
+  "description": "Agent skills by Beatechs.",
+  "owner": { "name": "Beatechs" },
+  "plugins": [
+    {
+      "name": "beatechs-agent-skills",
+      "source": "./",
+      "description": "Agent skills for learning to write skills and for real estate buyer intake."
+    }
+  ]
+}

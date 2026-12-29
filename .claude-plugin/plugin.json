@@ -1,0 +1,7 @@
+{
+  "name": "beatechs-agent-skills",
+  "description": "Agent skills for learning to write skills and for real estate buyer intake.",
+  "version": "0.1.0",
+  "author": { "name": "Cihan Topuz" },
+  "license": "MIT"
+}
