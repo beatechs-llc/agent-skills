@@ -45,7 +45,7 @@ Test with one sentence that should open the skill and one that shouldn't. Don't 
 
 ## Author
 
-Built by Cihan Topuz at [Beatechs](https://beatechs.com).
+Built by Cihan Topuz.
 
 ## License
 
